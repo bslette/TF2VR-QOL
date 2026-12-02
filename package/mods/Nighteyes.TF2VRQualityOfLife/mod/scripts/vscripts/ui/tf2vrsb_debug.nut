@@ -10,6 +10,7 @@ global function TF2VRSB_LogMapsLayout
 global function TF2VRSB_LogPlayerLayout
 global function TF2VRSB_LogPresetsLayout
 global function TF2VRSB_LogDeveloperLayout
+global function TF2VRSB_LogPage
 global function TF2VRSB_LogState
 global function TF2VRSB_LogEvent
 global function TF2VRSB_ToggleLayoutOverlay
@@ -19,6 +20,13 @@ global function TF2VRSB_CycleOverlayOpacity
 
 const string TF2VRSB_LAYOUT_OVERLAY = "tf2vrsb_overlay"
 const string TF2VRSB_LAYOUT_OPACITY = "tf2vrsb_overlay_opacity"
+
+struct
+{
+	var developerMenu = null
+	string activeLayoutPage = ""
+	var activeLayoutMenu = null
+} file
 
 void function TF2VRSB_DebugInit()
 {

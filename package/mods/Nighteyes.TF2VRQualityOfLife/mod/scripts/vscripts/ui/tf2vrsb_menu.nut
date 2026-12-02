@@ -8,6 +8,7 @@
 
 global function TF2VRSB_AddSandboxMenus
 global function TF2VRSB_AddPauseEntry
+global function TF2VRSB_SetButtonLabel
 
 const string TF2VRSB_VERSION = "1.7.0"
 const string TF2VRSB_PAUSE_MENU = "InGameSPMenu"
@@ -324,8 +325,6 @@ void function TF2VRSB_InitMaps()
 	}
 	if ( file.mapsPrev != null && file.mapsNext != null )
 	{
-		Hud_SetNavRight( file.mapsPrev, file.mapsNext )
-		Hud_SetNavLeft( file.mapsNext, file.mapsPrev )
 		Hud_SetNavDown( file.mapsPrev, file.mapsNext )
 		Hud_SetNavUp( file.mapsNext, file.mapsPrev )
 	}
